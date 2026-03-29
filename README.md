@@ -2,12 +2,6 @@
   <h4 align="center"
      </a>
     
-![Image](https://github.com/user-attachments/assets/fd8072bd-5987-4cb2-b659-692366e09416)
+![Image](https://github.com/user-attachments/assets/a423df61-e17a-449a-8eb4-bdc2b0a695d0)
 
-Leon / Chance | He / They | number 1 ada fan <3/j
-<h>
-<P></P>
-<3 @z0mbiedays my one and only
-<P> leon irl , idm doubles .</P>
-
-![Image](https://github.com/user-attachments/assets/ceebf8b1-eb28-4440-9803-a86f39425255)
+mostly with my wife, but i love c+h from anyone!
